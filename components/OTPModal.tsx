@@ -46,7 +46,7 @@ const OTPModal = ({ accountId, email }: { accountId: string; email: string; }) =
                         <Image src='/assets/icons/close-dark.svg' alt="close" width={20} height={20} onClick={() => (setIsOpen)} className="otp-close-button" />
                     </AlertDialogTitle>
                     <AlertDialogDescription className="subtitle-2 text-center text-light-100">
-                        We've sent a code to <span className="pl-1 text-brand">{email}</span>
+                        We&apos;ve sent a code to <span className="pl-1 text-brand">{email}</span>
                     </AlertDialogDescription>
                 </AlertDialogHeader>
 
@@ -66,7 +66,7 @@ const OTPModal = ({ accountId, email }: { accountId: string; email: string; }) =
                             {isLoading && <Image src="/assets/icons/loader.svg" alt="loader" width={24} height={24} className="ml-2 animate-spin" />}
                         </AlertDialogAction>
                         <div className="subtitle-2 mt-2 text-center text-light-100">
-                            Didn't get a code?
+                            Didn&apos;t get a code?
                             <Button type="button" variant="link" className="pl-1 text-brand" onClick={handleResendOtp}>
                                 Click to resend
                             </Button>
